@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MeditateToUnlock</title>
+<style>
+  :root { --bg:#0E1116; --card:#161B22; --text:#E8EAED; --dim:#9AA0A6; --accent:#7BC4A4; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { font-size:30px; margin:0 0 4px; }
+  .updated { color:var(--dim); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:20px; margin:36px 0 10px; color:var(--accent); }
+  p, li { color:var(--text); }
+  ul { padding-left:22px; }
+  li { margin:8px 0; }
+  strong { color:#fff; }
+  a { color:var(--accent); }
+  .lead { background:var(--card); border-radius:14px; padding:18px 20px; }
+  table { width:100%; border-collapse:collapse; margin-top:8px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #222933; vertical-align:top; }
+  th { color:var(--dim); font-weight:600; font-size:14px; }
+  footer { margin-top:48px; color:var(--dim); font-size:13px; border-top:1px solid #222933; padding-top:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy — MeditateToUnlock</h1>
+  <div class="updated">Last updated: 14 June 2026</div>
+
+  <p class="lead">MeditateToUnlock is a digital-wellbeing app that blocks distracting
+    apps until you complete a meditation. Plain version:
+    <strong>almost everything stays on your device.</strong></p>
+
+  <h2>What stays on your device (never transmitted)</h2>
+  <ul>
+    <li><strong>App-usage / foreground-app data (Android Usage Access).</strong> Used
+      only, on device, to detect which app is open during your scheduled block so the
+      "Meditate to unlock" screen can be shown. It is never stored, logged, or sent
+      anywhere.</li>
+    <li><strong>Screen Time selections (iOS Family Controls).</strong> The apps you
+      choose to block are represented by opaque system tokens. We cannot see which apps
+      they are; the selection never leaves the device.</li>
+    <li><strong>Motion / accelerometer samples.</strong> Sampled during a session only
+      to estimate stillness. Processed in real time and discarded; raw samples are
+      never stored or transmitted.</li>
+    <li><strong>Your settings</strong> (arm time, session length, allowlist, bypass count).</li>
+  </ul>
+
+  <h2>What may be synced (only if you enable accounts)</h2>
+  <p>If account sync is configured, the app may send to our backend:</p>
+  <ul>
+    <li><strong>Session records</strong>: date, duration, track name, a verification
+      confidence score, and pass/fail of each check.</li>
+    <li><strong>Bypass records</strong>: date and that a bypass was used.</li>
+  </ul>
+  <p>This exists solely to compute your streak server-side (so it survives a reinstall)
+    and is tied to an anonymous account id, not your name. We do not sell data, show
+    ads, or share data with third parties. If sync is not configured, the app is fully
+    offline and none of this leaves the device.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><strong>Supabase</strong> (only if account sync is enabled): stores the
+      session/bypass records above. With sync off (the default), the app uses no
+      third-party services and all meditation content plays on-device.</li>
+  </ul>
+
+  <h2>Permissions and why</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>iOS Screen Time / Family Controls</td><td>Apply and remove app shields</td></tr>
+    <tr><td>Android Usage Access</td><td>Detect the foregrounded app while blocked</td></tr>
+    <tr><td>Android Display-over-other-apps</td><td>Draw the unlock screen over a blocked app</td></tr>
+    <tr><td>Android Alarms &amp; reminders (exact alarm)</td><td>Start the block precisely at your set time</td></tr>
+    <tr><td>Notifications</td><td>Show the ongoing "blocked" notice; optional reminders</td></tr>
+    <tr><td>Motion</td><td>Estimate stillness during a session (on-device only)</td></tr>
+  </table>
+
+  <h2>Your control</h2>
+  <p>Calls and emergency services are never blocked. You can stop the schedule, change
+    settings, or uninstall at any time. Uninstalling removes all local data; to delete
+    synced data, contact us.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:tati.raman@gmail.com">tati.raman@gmail.com</a></p>
+
+  <footer>© 2026 MeditateToUnlock. The breathing and awareness techniques in the app are
+    traditional, public-domain practices.</footer>
+</div>
+</body>
+</html>
