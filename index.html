@@ -28,7 +28,7 @@
 <body>
 <div class="wrap">
   <h1>Privacy Policy — MeditateToUnlock</h1>
-  <div class="updated">Last updated: 14 June 2026</div>
+  <div class="updated">Last updated: 28 June 2026</div>
 
   <p class="lead">MeditateToUnlock is a digital-wellbeing app that blocks distracting
     apps until you complete a meditation. Plain version:
@@ -46,6 +46,11 @@
     <li><strong>Motion / accelerometer samples.</strong> Sampled during a session only
       to estimate stillness. Processed in real time and discarded; raw samples are
       never stored or transmitted.</li>
+    <li><strong>Microphone audio.</strong> Read from the microphone <em>during a
+      session only</em>, to count vocalizations (chants) for the unlock gate. The
+      signal is analyzed in real time on-device and discarded chunk by chunk. No
+      audio is recorded, saved, or transmitted, and the mic is closed when the
+      session ends.</li>
     <li><strong>Your settings</strong> (arm time, session length, allowlist, bypass count).</li>
   </ul>
 
@@ -77,6 +82,7 @@
     <tr><td>Android Alarms &amp; reminders (exact alarm)</td><td>Start the block precisely at your set time</td></tr>
     <tr><td>Notifications</td><td>Show the ongoing "blocked" notice; optional reminders</td></tr>
     <tr><td>Motion</td><td>Estimate stillness during a session (on-device only)</td></tr>
+    <tr><td>Microphone</td><td>Count chants during a session (on-device only; nothing recorded)</td></tr>
   </table>
 
   <h2>Your control</h2>
